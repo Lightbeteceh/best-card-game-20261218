@@ -77,10 +77,10 @@ button { font-family: var(--sans); cursor: pointer; }
 .difficulty button.on .d-note { color: var(--paper-2); }
 .title-right { padding: 36px 40px; background: var(--sheet-2); position: relative; overflow: hidden; }
 .fan { display: flex; justify-content: center; margin-top: 14px; margin-bottom: 42px; }
-.fan .card { margin: 0 -7px; box-shadow: 10px 14px 0 rgba(51,32,58,.16); }
-.fan .card:nth-child(1) { transform: rotate(-7deg) translateY(16px); }
+.fan .card { margin: 0 7px; box-shadow: 10px 14px 0 rgba(51,32,58,.16); }
+.fan .card:nth-child(1) { transform: rotate(-4deg) translateY(12px); }
 .fan .card:nth-child(2) { transform: translateY(-6px); z-index: 2; }
-.fan .card:nth-child(3) { transform: rotate(7deg) translateY(16px); }
+.fan .card:nth-child(3) { transform: rotate(4deg) translateY(12px); }
 .house-index { margin-top: 34px; border-top: 3px double var(--rule); padding-top: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 30px; }
 .house-index .row { display: flex; align-items: baseline; gap: 10px; font-size: 13px; }
 .house-index .row .dots { flex: 1; border-bottom: 2px dotted var(--ink-soft); }
