@@ -1,5 +1,9 @@
 # The Ninth Ledger
 
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/Lightbeteceh/best-card-game-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/Lightbeteceh/best-card-game-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+
 An original, offline card duel for the desktop browser. Shelve specimen
 cards against the Archivist on three shelves; after both sides shelve,
 every shelf clashes and the higher total deals the difference as damage.
@@ -39,7 +43,7 @@ to zero, or stand higher at the closing bell after round 14.
   balance simulator run the identical file.
 - `test/unit.mjs` — engine assertions. `test/simulate.mjs` — AI-vs-AI
   balance runs (240 games per pairing).
-- `screenshots/` — `1-title`, `2-table`, `3-win`, `4-loss` PNGs, rendered
+- `screenshots/` — `1-title`, `2-table`, `3-win`, `4-loss` JPEGs (1280×800), rendered
   from the game's own code (`?scene=title|table|win|loss&shot=1` stages
   real engine states reached by playing real rounds).
 - `main.ts` — Node 22 entry point; copies `game/` + `screenshots/` to `/output`
