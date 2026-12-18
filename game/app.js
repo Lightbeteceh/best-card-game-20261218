@@ -48,8 +48,8 @@
   /* ---------- card rendering ------------------------------------------- */
   function artSvg(d) {
     var h = C.HOUSES[d.house];
-    return '<svg viewBox="0 0 100 100" fill="none" stroke="' + h.ink +
-      '" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' +
+    return '<svg viewBox="0 0 100 100" fill="none" stroke="#ffffff" ' +
+      'stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' +
       d.art + '"/></svg>';
   }
   function houseMark(house) {

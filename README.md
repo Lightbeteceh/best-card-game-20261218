@@ -4,9 +4,13 @@
 [![rank](https://make.fun/badge/best-card-game-20261218-0000/Lightbeteceh/best-card-game-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 [![reward](https://make.fun/badge/best-card-game-20261218-0000/Lightbeteceh/best-card-game-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
-An original, offline card duel for the desktop browser. Shelve specimen
-cards against the Archivist on three shelves; after both sides shelve,
-every shelf clashes and the higher total deals the difference as damage.
+**A lane-duel card game against the Archivist.** Shelve vivid specimen
+cards on three shelves, then every shelf clashes at once — the higher
+total deals the difference as damage, ties strike off both sides, and
+winning cards stay but wear down. 20 original cards in 4 colour-coded
+houses, 6 keywords printed on every card, same-house synergy, an AI that
+searches every legal placement, 3 difficulties, seeded replays,
+synthesized sound, mouse + full keyboard play, fully offline.
 
 Built for the Make.fun bounty **best-card-game-20261218-0000**
 ("Make the best card game", $100, deadline 19 Dec 2026 00:00 UTC).
