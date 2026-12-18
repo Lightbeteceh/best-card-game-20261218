@@ -4,10 +4,10 @@
   'use strict';
 
   var HOUSES = {
-    INK:   { label: 'INK',   tint: '#e6dff0', ink: '#3d2440', mark: 'M50 12 L62 50 L50 88 L38 50 Z M50 34 L56 50 L50 66 L44 50 Z' },
-    BRASS: { label: 'BRASS', tint: '#f0e4d8', ink: '#5a3418', mark: 'M50 14 a36 36 0 1 0 0.01 0 M50 32 a18 18 0 1 0 0.01 0 M50 14 V32 M50 68 V86 M14 50 H32 M68 50 H86' },
-    GLASS: { label: 'GLASS', tint: '#dce8ea', ink: '#1f3d44', mark: 'M50 12 L86 50 L50 88 L14 50 Z M14 50 H86 M50 12 L34 50 L50 88 M50 12 L66 50 L50 88' },
-    THORN: { label: 'THORN', tint: '#e2ead9', ink: '#2c4226', mark: 'M50 88 V40 M50 58 C36 58 26 48 24 34 C38 36 48 44 50 58 M50 46 C64 46 74 36 76 22 C62 24 52 32 50 46' }
+    INK:   { label: 'INK',   tint: '#e2dfef', ink: '#3a2d5c', mark: 'M50 12 L62 50 L50 88 L38 50 Z M50 34 L56 50 L50 66 L44 50 Z' },
+    BRASS: { label: 'BRASS', tint: '#f0e2c9', ink: '#6b4218', mark: 'M50 14 a36 36 0 1 0 0.01 0 M50 32 a18 18 0 1 0 0.01 0 M50 14 V32 M50 68 V86 M14 50 H32 M68 50 H86' },
+    GLASS: { label: 'GLASS', tint: '#d7e8e4', ink: '#1f4a4a', mark: 'M50 12 L86 50 L50 88 L14 50 Z M14 50 H86 M50 12 L34 50 L50 88 M50 12 L66 50 L50 88' },
+    THORN: { label: 'THORN', tint: '#dde8cf', ink: '#2f4d2a', mark: 'M50 88 V40 M50 58 C36 58 26 48 24 34 C38 36 48 44 50 58 M50 46 C64 46 74 36 76 22 C62 24 52 32 50 46' }
   };
 
   var KEYWORDS = {
