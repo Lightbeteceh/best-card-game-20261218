@@ -1,5 +1,5 @@
 /* The Ninth Ledger — editorial specimen-archive.
-   Bottle-green baize, bone sheets, copper accent. Sharp corners,
+   Bottle-green baize, bone sheets, brass-yellow accent. Sharp corners,
    double rules, dotted leaders, wide-tracked micro-labels. */
 @font-face { font-family: 'Playfair Display'; src: url('fonts/playfair-900.ttf'); font-weight: 900; }
 @font-face { font-family: 'Playfair Display'; src: url('fonts/playfair-700.ttf'); font-weight: 700; }
@@ -15,8 +15,8 @@
   --sheet-2: #e8e1cf;
   --ink: #1e2b26;
   --ink-soft: #4c5d55;
-  --brick: #b05c2e;
-  --brick-dark: #8a451f;
+  --brick: #c9962e;
+  --brick-dark: #7d5a12;
   --rule: #1e2b26;
   --serif: 'Playfair Display', Georgia, serif;
   --sans: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
@@ -43,7 +43,7 @@ button { font-family: var(--sans); cursor: pointer; }
 }
 .masthead::after { content: ''; position: absolute; left: 0; right: 0; bottom: 3px; border-bottom: 1px solid var(--sheet); }
 .masthead .micro-soft { color: #c9dcd2; }
-.masthead .wordmark em { color: #e0955a; }
+.masthead .wordmark em { color: #e8c15a; }
 .masthead .wordmark { font-family: var(--serif); font-weight: 900; font-size: 27px; letter-spacing: .01em; }
 .masthead .wordmark em { font-style: italic; font-weight: 700; color: var(--brick); }
 .masthead .meta { display: flex; gap: 28px; align-items: baseline; }
@@ -100,7 +100,7 @@ button { font-family: var(--sans); cursor: pointer; }
 .card::before { content: ''; position: absolute; inset: 4px; border: 1px solid rgba(30,43,38,.35); pointer-events: none; }
 .card .top { display: flex; align-items: center; gap: 5px; padding-right: 2px; flex: none; }
 .cost {
-  width: 22px; height: 22px; flex: none; background: var(--brick); color: #fff;
+  width: 22px; height: 22px; flex: none; background: var(--brick); color: #241a05;
   transform: rotate(45deg); display: grid; place-items: center; margin: 2px;
 }
 .cost span { transform: rotate(-45deg); font-family: var(--serif); font-weight: 900; font-size: 15px; }
@@ -124,7 +124,7 @@ button { font-family: var(--sans); cursor: pointer; }
 .card.unaffordable .cost { background: var(--ink-soft); }
 button.card { cursor: pointer; }
 button.card:hover:not(:disabled) { transform: translateY(-10px); }
-.card.selected { transform: translateY(-16px); outline: 3px solid var(--brick); outline-offset: 2px; box-shadow: 8px 14px 0 rgba(176,92,46,.45); }
+.card.selected { transform: translateY(-16px); outline: 3px solid var(--brick); outline-offset: 2px; box-shadow: 8px 14px 0 rgba(201,150,46,.5); }
 .card .key-hint { position: absolute; top: -11px; right: -8px; background: var(--ink); color: var(--sheet); font-size: 11px; font-weight: 700; width: 22px; height: 22px; display: grid; place-items: center; z-index: 3; }
 
 /* ---------- table ---------- */
@@ -167,7 +167,7 @@ button.card:hover:not(:disabled) { transform: translateY(-10px); }
 }
 .shelf.legal { outline: 3px solid var(--brick); outline-offset: 2px; background: #faf6ea; cursor: pointer; }
 .shelf.legal:hover { background: #fffdf4; }
-.shelf.won { background: #f0ddc8; }
+.shelf.won { background: #f2e3ba; }
 .shelf.lost { background: #d8dccf; }
 .hex-chip { background: var(--ink); color: var(--sheet); font-size: 10.5px; font-weight: 700; letter-spacing: .14em; padding: 2px 7px; }
 
