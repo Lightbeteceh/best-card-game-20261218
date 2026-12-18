@@ -39,10 +39,12 @@ to zero, or stand higher at the closing bell after round 14.
   balance simulator run the identical file.
 - `test/unit.mjs` — engine assertions. `test/simulate.mjs` — AI-vs-AI
   balance runs (240 games per pairing).
-- `screenshots/` — title, mid-duel table, win and loss screens, rendered
+- `screenshots/` — `1-title`, `2-table`, `3-win`, `4-loss` PNGs, rendered
   from the game's own code (`?scene=title|table|win|loss&shot=1` stages
   real engine states reached by playing real rounds).
-- `main.ts` — Node 22 entry point; validates the bundle and writes `out/`.
+- `main.ts` — Node 22 entry point; copies `game/` + `screenshots/` to `/output`
+  and writes `dossier.json` with the vendored `vendor/makefun-game.ts`
+  (copied unchanged from the official kit).
 
 ## Balance (measured, AI vs AI, 240 games each)
 
